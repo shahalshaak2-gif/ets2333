@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Ets2Cab" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#F59E0B</item>
+        <item name="colorPrimaryVariant">#B45309</item>
+        <item name="colorOnPrimary">#090D14</item>
+        <item name="android:windowBackground">#0A0D12</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
